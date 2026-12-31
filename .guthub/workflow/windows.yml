@@ -5,7 +5,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - run: 7z x -y PedalBox-Windows-1.zip
+      - run: 7z x -y PedalBox-Windows-2.zip
       - run: cmake -S PedalBoxWin -B build -A x64
       - run: cmake --build build --config Release --parallel
       - uses: actions/upload-artifact@v4
